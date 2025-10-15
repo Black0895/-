@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าเว็บของฉัน</title>
+
+    <!-- 🔗 ตัวอย่างเชื่อมฟอนต์จาก Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Prompt&display=swap" rel="stylesheet">
+
+    <!-- 🔗 ใส่ไอคอนบนแท็บเบราว์เซอร์ -->
+    <link rel="icon" href="logo.png" type="image/png">
+
+    <style>
+        body {
+            font-family: 'Prompt', sans-serif;
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding-top: 100px;
+        }
+        h1 {
+            color: gold;
+        }
+        button {
+            background-color: gold;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: orange;
+        }
+        a {
+            color: gold;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <h1>สวัสดีครับ นี่คือหน้าเว็บ HTML ของผม!</h1>
+    <p>ทำด้วยโค้ด HTML + CSS แบบง่ายๆ</p>
+
+    <button onclick="alert('ขอบคุณที่กด!')">กดที่ข้างล่าง</button>
+
+    <!-- 🔗 ลิงก์ที่กดไป Google Site ได้จริง -->
+    <p>
+        <a href="https://sites.google.com/svc.ac.th/68219100031/%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A3%E0%B8%81" 
+           target="_blank">
+           ไปที่ Google Site
+        </a>
+    </p>
+</body>
+</html>
